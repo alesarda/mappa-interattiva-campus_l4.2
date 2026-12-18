@@ -167,3 +167,13 @@ function aggiornaPannelloInfo(idDa, idA) {
     pannello.textContent = "Clicca su un edificio per visualizzarne i dettagli e calcolare il percorso.";
   }
 }
+
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', async () => {
+    try {
+      await navigator.serviceWorker.register('./sw.js', { scope: './' });
+    } catch (errore) {
+      console.error('Registrazione Service Worker fallita:', errore);
+    }
+  });
+}
