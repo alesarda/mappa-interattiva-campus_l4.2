@@ -1,0 +1,15 @@
+{
+  "ed-bluscuro":  { "n1": 85 },
+  "ed-arancione": { "n2": 105 },
+  "ed-bluchiaro": { "n4": 85 },
+  "ed-viola":     { "n5": 85 },
+  "ed-rosso":     { "n7": 85 },
+
+  "n1": { "ed-bluscuro": 85, "n2": 70 },
+  "n2": { "ed-arancione": 105, "n1": 70, "n3": 80 },
+  "n3": { "n2": 80, "n4": 150, "n6": 390 },
+  "n4": { "ed-bluchiaro": 85, "n3": 150 },
+  "n5": { "ed-viola": 85, "n6": 150 },
+  "n6": { "n3": 390, "n5": 150, "n7": 150 },
+  "n7": { "ed-rosso": 85, "n6": 150 }
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mappa Interattiva Campus - Navigazione Dijkstra</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Navigatore Campus</h1>
+    <p>Seleziona partenza e destinazione dai menu oppure clicca direttamente sugli edifici nella mappa.</p>
+  </header>
+
+  <main>
+    <div class="controlli">
+      <div class="campo">
+        <label for="select-da">Partenza:</label>
+        <select id="select-da">
+          <option value="">-- Seleziona partenza --</option>
+        </select>
+      </div>
+
+      <div class="campo">
+        <label for="select-a">Destinazione:</label>
+        <select id="select-a">
+          <option value="">-- Seleziona destinazione --</option>
+        </select>
+      </div>
+
+      <button id="btn-reset" type="button">Azzera</button>
+    </div>
+
+    
+
+    <!-- Contenitore dove verrà caricata dinamicamente mappa.svg -->
+    <div id="mappa-container"></div>
+  </main>
+
+  <!-- Carichiamo prima l'algoritmo e poi la logica dell'interfaccia -->
+  <script src="dijkstra.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

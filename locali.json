@@ -1,0 +1,27 @@
+[
+  {
+    "id": "ed-bluscuro",
+    "nome": "Blocco A (Blu Scuro)",
+    "descrizione": "Aule didattiche del triennio."
+  },
+  {
+    "id": "ed-arancione",
+    "nome": "Segreteria (Arancione)",
+    "descrizione": "Uffici amministrativi e presidenza."
+  },
+  {
+    "id": "ed-viola",
+    "nome": "Lab Informatica (Viola)",
+    "descrizione": "Laboratori multimediali e reti."
+  },
+  {
+    "id": "ed-bluchiaro",
+    "nome": "Biblioteca (Blu Chiaro)",
+    "descrizione": "Aula studio e archivio."
+  },
+  {
+    "id": "ed-rosso",
+    "nome": "Palestra (Rosso)",
+    "descrizione": "Impianti sportivi e spogliatoi."
+  }
+]

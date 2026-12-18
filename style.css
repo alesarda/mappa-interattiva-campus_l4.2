@@ -1,0 +1,248 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.controlli {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: flex-end;
+  background: #ffffff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  margin-bottom: 15px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 200px;
+}
+
+.campo label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #475569;
+}
+
+select, button {
+  padding: 9px 12px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.95rem;
+}
+
+button {
+  background-color: #64748b;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background-color: #475569;
+}
+
+.pannello-info {
+  background: #e0f2fe;
+  border-left: 4px solid #0284c7;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+  font-size: 0.95rem;
+}
+
+#mappa-container {
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+#mappa-container svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Interattività edifici */
+.edificio {
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.edificio:hover rect {
+  filter: brightness(0.95);
+}
+
+/* Evidenziazione Partenza (Verde) */
+.edificio.attivo-partenza rect {
+  stroke: #16a34a !important;
+  stroke-width: 5 !important;
+  filter: drop-shadow(0 0 8px rgba(22, 163, 74, 0.5));
+}
+
+/* Evidenziazione Destinazione (Rosso/Arancio) */
+.edificio.attivo-destinazione rect {
+  stroke: #dc2626 !important;
+  stroke-width: 5 !important;
+  filter: drop-shadow(0 0 8px rgba(220, 38, 38, 0.5));
+}
+
+/* Stile per la linea del percorso dinamico (Serpentina in movimento) */
+.percorso-animato {
+  fill: none;
+  stroke: #0284c7;
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 12, 12;
+  animation: serpentina 1s linear infinite;
+  filter: drop-shadow(0px 0px 6px rgba(2, 132, 199, 0.6));
+}
+
+@keyframes serpentina {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.controlli {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: flex-end;
+  background: #ffffff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  margin-bottom: 15px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 200px;
+}
+
+.campo label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #475569;
+}
+
+select, button {
+  padding: 9px 12px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.95rem;
+}
+
+button {
+  background-color: #64748b;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background-color: #475569;
+}
+
+#mappa-container {
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+#mappa-container svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Interattività edifici */
+.edificio {
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.edificio:hover rect {
+  filter: brightness(0.95);
+}
+
+/* Evidenziazione Partenza (Verde) */
+.edificio.attivo-partenza rect {
+  stroke: #16a34a !important;
+  stroke-width: 5 !important;
+  filter: drop-shadow(0 0 8px rgba(22, 163, 74, 0.5));
+}
+
+/* Evidenziazione Destinazione (Rosso/Arancio) */
+.edificio.attivo-destinazione rect {
+  stroke: #dc2626 !important;
+  stroke-width: 5 !important;
+  filter: drop-shadow(0 0 8px rgba(220, 38, 38, 0.5));
+}
+
+/* Stile per la linea del percorso dinamico (Serpentina in movimento) */
+.percorso-animato {
+  fill: none;
+  stroke: #0284c7;
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 12, 12;
+  animation: serpentina 1s linear infinite;
+  filter: drop-shadow(0px 0px 6px rgba(2, 132, 199, 0.6));
+}
+
+@keyframes serpentina {
+  from {
+    stroke-dashoffset: 24;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
